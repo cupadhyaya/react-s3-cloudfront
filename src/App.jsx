@@ -6,6 +6,7 @@ function App() {
   return (
     <>
       <h1>Hello My Test React Project</h1>
+      <p>Welcome to the world</p>
     </>
   );
 }
